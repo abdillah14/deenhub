@@ -21,6 +21,18 @@ function parseToday(hhmm: string): Date {
   return d;
 }
 
+/** Today’s clock time for a prayer slot (used for past / future styling). */
+export function getPrayerMomentToday(slot: PrayerSlot, now: Date = new Date()): Date {
+  const [h, m] = slot.time.split(":").map(Number);
+  const d = new Date(now);
+  d.setHours(h, m, 0, 0);
+  return d;
+}
+
+export function isPrayerTimePast(slot: PrayerSlot, now: Date = new Date()): boolean {
+  return getPrayerMomentToday(slot, now) < now;
+}
+
 export function getNextPrayer(
   slots: PrayerSlot[],
   now: Date = new Date(),
@@ -44,4 +56,14 @@ export function formatCountdown(ms: number): string {
   const s = totalSec % 60;
   if (h > 0) return `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
   return `${m}:${String(s).padStart(2, "0")}`;
+}
+
+/** Split countdown for a segmented UI (always non-negative parts). */
+export function getCountdownParts(ms: number): { h: number; m: number; s: number } {
+  if (ms <= 0) return { h: 0, m: 0, s: 0 };
+  const totalSec = Math.floor(ms / 1000);
+  const h = Math.floor(totalSec / 3600);
+  const m = Math.floor((totalSec % 3600) / 60);
+  const s = totalSec % 60;
+  return { h, m, s };
 }

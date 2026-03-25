@@ -29,6 +29,7 @@ export function MainTabs() {
 
   return (
     <Tab.Navigator
+      detachInactiveScreens={false}
       screenOptions={{
         headerShown: false,
         tabBarActiveTintColor: isDark ? "#e8d48b" : "#1e3a5f",
