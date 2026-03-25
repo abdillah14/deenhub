@@ -1,0 +1,107 @@
+{
+  "common": {
+    "appName": "DeenHub",
+    "continue": "Endelea",
+    "error": "Kuna hitilafu",
+    "retry": "Jaribu tena",
+    "cancel": "Ghairi",
+    "save": "Hifadhi"
+  },
+  "onboarding": {
+    "slide1Title": "Sala kwa ujumla",
+    "slide1Body": "Ona nyakati za sala za leo na kuhesabu muda hadi sala inayofuata.",
+    "slide2Title": "Misikiti karibu nawe",
+    "slide2Body": "Chunguza misikiti kwenye ramani na maelezo ya wakati wa iqamah.",
+    "slide3Title": "Zana kwa muumini",
+    "slide3Body": "Tasbih, Zaka, na Mirath katika programu moja tulivu.",
+    "next": "Ifuatayo",
+    "getStarted": "Anza"
+  },
+  "language": {
+    "title": "Chagua lugha",
+    "subtitle": "Unaweza kubadilisha baadaye katika mipangilio.",
+    "english": "Kiingereza",
+    "swahili": "Kiswahili",
+    "french": "Kifaransa"
+  },
+  "tabs": {
+    "home": "Nyumbani",
+    "mosques": "Misikiti",
+    "tasbih": "Tasbih",
+    "zakat": "Zaka",
+    "mirath": "Mirath"
+  },
+  "home": {
+    "title": "Leo",
+    "subtitle": "Nyakati za sala",
+    "nextPrayer": "Sala inayofuata",
+    "startsIn": "Inaanza baada ya",
+    "allPrayers": "Nyakati za leo",
+    "settings": "Mipangilio",
+    "theme": "Mandhari",
+    "language": "Lugha",
+    "themeLight": "Mwanga",
+    "themeDark": "Giza",
+    "themeSystem": "Mfumo"
+  },
+  "prayer": {
+    "fajr": "Alfajiri",
+    "sunrise": "Kuchomoza jua",
+    "dhuhr": "Dhuhuri",
+    "asr": "Asari",
+    "maghrib": "Magharibi",
+    "isha": "Isha"
+  },
+  "mosques": {
+    "title": "Misikiti karibu",
+    "loadingMap": "Inapakia ramani…",
+    "locationDenied": "Ruhusa ya mahali inahitajika ili kuonyesha ramani kwako.",
+    "openSettings": "Fungua mipangilio",
+    "mapboxTokenMissing": "Ongeza tokeni ya Mapbox katika EXPO_PUBLIC_MAPBOX_ACCESS_TOKEN ili kupakia ramani (unahitaji muundo wa maendeleo).",
+    "iqamah": "Iqamah",
+    "fajr": "Alfajiri",
+    "dhuhr": "Dhuhuri",
+    "asr": "Asari",
+    "maghrib": "Magharibi",
+    "isha": "Isha",
+    "tapMarker": "Gusa alama kwa maelezo",
+    "tapList": "Gusa msikiti kwa nyakati za iqamah",
+    "tapForTimes": "Nyakati za iqamah — gusa kwa maelezo",
+    "nativeMapUnavailable": "Ramani inahitaji muundo wa asili na Mapbox (npx expo prebuild, kisha npx expo run:android au run:ios). Expo Go haina Mapbox — tunatumia orodha hapa chini kwa sasa."
+  },
+  "tasbih": {
+    "title": "Tasbih",
+    "subtitle": "Gusa kuhesabu",
+    "count": "Hesabu",
+    "reset": "Weka upya",
+    "resetConfirm": "Weka upya hesabu?"
+  },
+  "zakat": {
+    "title": "Kikokotoo cha Zaka",
+    "subtitle": "2.5% ya jumla ya mali (rahisi)",
+    "cash": "Pesa taslimu",
+    "gold": "Thamani ya dhahabu",
+    "silver": "Thamani ya fedha",
+    "debts": "Madeni",
+    "calculate": "Hesabu",
+    "netAssets": "Jumla ya mali halisi",
+    "zakatDue": "Zaka inayostahili (2.5%)",
+    "note": "Hii ni makadirio rahisi. Shauriana na mtaalamu wa dini."
+  },
+  "mirath": {
+    "title": "Mirath (msingi)",
+    "subtitle": "Sehemu rahisi kwa mke/mwume na watoto",
+    "estate": "Jumla ya urithi",
+    "sons": "Wanaume",
+    "daughters": "Wasichana",
+    "hasSpouse": "Mwenzi",
+    "calculate": "Hesabu",
+    "spouseShare": "Mwenzi",
+    "childrenTotal": "Watoto (jumla)",
+    "perSon": "Kwa kila mwanaume",
+    "perDaughter": "Kwa kila msichana",
+    "warning": "Kesi nyingi zinahitaji fiqh ya kina. Tumia kielimu tu.",
+    "invalidEstate": "Weka kiasi cha urithi kinachostahili.",
+    "noHeirs": "Ongeza mwenzi au angalau mtoto mmoja."
+  }
+}

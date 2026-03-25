@@ -1,0 +1,107 @@
+{
+  "common": {
+    "appName": "DeenHub",
+    "continue": "Continue",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "onboarding": {
+    "slide1Title": "Prayer at a glance",
+    "slide1Body": "See today’s prayer times and a live countdown to the next salah.",
+    "slide2Title": "Mosques near you",
+    "slide2Body": "Explore nearby masajid on the map with iqamah-focused details.",
+    "slide3Title": "Tools for the believer",
+    "slide3Body": "Tasbih, Zakat, and Mirath calculators in one calm, focused app.",
+    "next": "Next",
+    "getStarted": "Get started"
+  },
+  "language": {
+    "title": "Choose your language",
+    "subtitle": "You can change this anytime in settings.",
+    "english": "English",
+    "swahili": "Swahili",
+    "french": "French"
+  },
+  "tabs": {
+    "home": "Home",
+    "mosques": "Mosques",
+    "tasbih": "Tasbih",
+    "zakat": "Zakat",
+    "mirath": "Mirath"
+  },
+  "home": {
+    "title": "Today",
+    "subtitle": "Prayer times",
+    "nextPrayer": "Next prayer",
+    "startsIn": "Starts in",
+    "allPrayers": "Today’s times",
+    "settings": "Settings",
+    "theme": "Theme",
+    "language": "Language",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System"
+  },
+  "prayer": {
+    "fajr": "Fajr",
+    "sunrise": "Sunrise",
+    "dhuhr": "Dhuhr",
+    "asr": "Asr",
+    "maghrib": "Maghrib",
+    "isha": "Isha"
+  },
+  "mosques": {
+    "title": "Nearby mosques",
+    "loadingMap": "Loading map…",
+    "locationDenied": "Location permission is needed to center the map on you.",
+    "openSettings": "Open settings",
+    "mapboxTokenMissing": "Add your Mapbox public token in EXPO_PUBLIC_MAPBOX_ACCESS_TOKEN to load the map (development build required).",
+    "iqamah": "Iqamah",
+    "fajr": "Fajr",
+    "dhuhr": "Dhuhr",
+    "asr": "Asr",
+    "maghrib": "Maghrib",
+    "isha": "Isha",
+    "tapMarker": "Tap a pin for details",
+    "tapList": "Tap a mosque for iqamah times",
+    "tapForTimes": "Iqamah times — tap to expand",
+    "nativeMapUnavailable": "The interactive map needs a native build with Mapbox (run npx expo prebuild, then npx expo run:android or run:ios). Expo Go does not include Mapbox — using the list below for now."
+  },
+  "tasbih": {
+    "title": "Tasbih",
+    "subtitle": "Tap to count",
+    "count": "Count",
+    "reset": "Reset",
+    "resetConfirm": "Reset counter?"
+  },
+  "zakat": {
+    "title": "Zakat calculator",
+    "subtitle": "2.5% on net zakatable assets (simplified)",
+    "cash": "Cash (currency units)",
+    "gold": "Gold value",
+    "silver": "Silver value",
+    "debts": "Debts owed",
+    "calculate": "Calculate",
+    "netAssets": "Net assets",
+    "zakatDue": "Zakat due (2.5%)",
+    "note": "This is a simplified estimate. Consult a scholar for your situation."
+  },
+  "mirath": {
+    "title": "Mirath (basic)",
+    "subtitle": "Simplified shares for spouse and children",
+    "estate": "Total estate",
+    "sons": "Sons",
+    "daughters": "Daughters",
+    "hasSpouse": "Spouse",
+    "calculate": "Calculate",
+    "spouseShare": "Spouse",
+    "childrenTotal": "Children (total)",
+    "perSon": "Per son",
+    "perDaughter": "Per daughter",
+    "warning": "Many cases need detailed fiqh. Use this only as a rough educational estimate.",
+    "invalidEstate": "Enter a positive estate amount.",
+    "noHeirs": "Add a spouse or at least one child."
+  }
+}

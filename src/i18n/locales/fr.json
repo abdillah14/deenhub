@@ -1,0 +1,107 @@
+{
+  "common": {
+    "appName": "DeenHub",
+    "continue": "Continuer",
+    "error": "Une erreur s’est produite",
+    "retry": "Réessayer",
+    "cancel": "Annuler",
+    "save": "Enregistrer"
+  },
+  "onboarding": {
+    "slide1Title": "La prière en un coup d’œil",
+    "slide1Body": "Consultez les horaires du jour et le décompte avant la prochaine prière.",
+    "slide2Title": "Les mosquées près de vous",
+    "slide2Body": "Explorez les mosquées sur la carte avec des infos utiles sur l’iqamah.",
+    "slide3Title": "Des outils pour le croyant",
+    "slide3Body": "Tasbih, Zakat et Mirath dans une application sobre et apaisante.",
+    "next": "Suivant",
+    "getStarted": "Commencer"
+  },
+  "language": {
+    "title": "Choisissez la langue",
+    "subtitle": "Vous pourrez la modifier plus tard dans les réglages.",
+    "english": "Anglais",
+    "swahili": "Swahili",
+    "french": "Français"
+  },
+  "tabs": {
+    "home": "Accueil",
+    "mosques": "Mosquées",
+    "tasbih": "Tasbih",
+    "zakat": "Zakat",
+    "mirath": "Mirath"
+  },
+  "home": {
+    "title": "Aujourd’hui",
+    "subtitle": "Horaires de prière",
+    "nextPrayer": "Prochaine prière",
+    "startsIn": "Dans",
+    "allPrayers": "Horaires du jour",
+    "settings": "Réglages",
+    "theme": "Thème",
+    "language": "Langue",
+    "themeLight": "Clair",
+    "themeDark": "Sombre",
+    "themeSystem": "Système"
+  },
+  "prayer": {
+    "fajr": "Fajr",
+    "sunrise": "Lever du soleil",
+    "dhuhr": "Dhuhr",
+    "asr": "Asr",
+    "maghrib": "Maghrib",
+    "isha": "Isha"
+  },
+  "mosques": {
+    "title": "Mosquées à proximité",
+    "loadingMap": "Chargement de la carte…",
+    "locationDenied": "La localisation est nécessaire pour centrer la carte sur vous.",
+    "openSettings": "Ouvrir les réglages",
+    "mapboxTokenMissing": "Ajoutez votre jeton Mapbox public dans EXPO_PUBLIC_MAPBOX_ACCESS_TOKEN (build de développement requis).",
+    "iqamah": "Iqamah",
+    "fajr": "Fajr",
+    "dhuhr": "Dhuhr",
+    "asr": "Asr",
+    "maghrib": "Maghrib",
+    "isha": "Isha",
+    "tapMarker": "Touchez une épingle pour les détails",
+    "tapList": "Touchez une mosquée pour les horaires d’iqamah",
+    "tapForTimes": "Horaires d’iqamah — touchez pour afficher",
+    "nativeMapUnavailable": "La carte interactive nécessite une build native avec Mapbox (npx expo prebuild, puis npx expo run:android ou run:ios). Expo Go n’inclut pas Mapbox — liste ci-dessous pour l’instant."
+  },
+  "tasbih": {
+    "title": "Tasbih",
+    "subtitle": "Touchez pour compter",
+    "count": "Compte",
+    "reset": "Réinitialiser",
+    "resetConfirm": "Réinitialiser le compteur ?"
+  },
+  "zakat": {
+    "title": "Calculateur de Zakat",
+    "subtitle": "2,5 % sur les actifs nets (simplifié)",
+    "cash": "Liquidités",
+    "gold": "Valeur de l’or",
+    "silver": "Valeur de l’argent",
+    "debts": "Dettes",
+    "calculate": "Calculer",
+    "netAssets": "Actifs nets",
+    "zakatDue": "Zakat due (2,5 %)",
+    "note": "Estimation simplifiée. Consultez un savant pour votre situation."
+  },
+  "mirath": {
+    "title": "Mirath (simple)",
+    "subtitle": "Parts simplifiées pour conjoint et enfants",
+    "estate": "Patrimoine total",
+    "sons": "Fils",
+    "daughters": "Filles",
+    "hasSpouse": "Conjoint",
+    "calculate": "Calculer",
+    "spouseShare": "Conjoint",
+    "childrenTotal": "Enfants (total)",
+    "perSon": "Par fils",
+    "perDaughter": "Par fille",
+    "warning": "De nombreux cas exigent une analyse fiqh détaillée. Usage pédagogique uniquement.",
+    "invalidEstate": "Indiquez un patrimoine positif.",
+    "noHeirs": "Ajoutez un conjoint ou au moins un enfant."
+  }
+}
