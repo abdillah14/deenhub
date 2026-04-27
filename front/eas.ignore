@@ -1,0 +1,24 @@
+node_modules/*/
+.expo/*/
+.git/*/
+android/app/build/*/
+android/build/*/
+android/.gradle/*/
+ios/build/*/
+ios/Pods/*/
+.vscode/*/
+.idea/*/
+# Logs
+*.log
+
+# Env files (important!)
+.env
+.env.local
+
+# Build output
+dist
+build
+
+# OS files
+.DS_Store
+Thumbs.db
